@@ -1,0 +1,11 @@
+[project]
+name = "get-ga-mktg-channel-groups"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-analytics-admin>=0.26.0",
+    "google-auth-httplib2>=0.3.0",
+    "google-auth-oauthlib>=1.2.3",
+]
